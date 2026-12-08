@@ -1,0 +1,55 @@
+.live-state.demo{background:#fff4df;color:#93651b}.live-state.demo .state-dot{background:#e0a53a;box-shadow:0 0 0 4px #f8e9c9}
+.directory-heading{padding:65px 5.5% 29px}.directory-heading h1{font:600 39px/1.2 Manrope,sans-serif;letter-spacing:-.05em;margin:16px 0 9px}.directory-heading>p{color:#7d8580;font-size:12px;margin:0 0 25px}.station-search{height:49px;border:1px solid var(--line);border-radius:8px;display:flex;align-items:center;padding:0 13px;gap:10px;max-width:560px}.station-search>span:first-child{font-size:21px;color:#929994}.station-search input{flex:1;min-width:0;border:0;outline:0;font:12px 'DM Sans',sans-serif}.station-search input::placeholder{color:#a3aaa5}.station-search .station-count{white-space:nowrap}.station-directory-list{padding:0 5.5%;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.directory-card{min-width:0;display:flex;align-items:center;gap:12px;padding:13px;border:1px solid var(--line);border-radius:8px;transition:border-color .18s,transform .18s}.directory-icon{width:34px;height:34px;display:grid;place-items:center;border-radius:9px;background:#faf0ee;color:var(--red);font-size:18px;flex:0 0 34px}.directory-copy{min-width:0;flex:1}.directory-copy strong,.directory-copy small{display:block;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.directory-copy strong{font-size:11px}.directory-copy small{font-size:9px;color:#929994;margin-top:4px}.directory-coords{font:9px ui-monospace,monospace;color:#7f8882}.directory-arrow{color:#aab1ac;font-size:13px}.directory-card[hidden]{display:none}.station-directory>.empty-state{margin:0 5.5%}.station-directory .rail-footer{margin:0 5.5%}@media(max-width:700px){.directory-heading{padding:40px 0 22px}.directory-heading h1{font-size:32px}.station-directory-list{padding:0;grid-template-columns:1fr}.directory-coords{font-size:8px}.station-directory .rail-footer{margin:0}}
+.map-unavailable{height:100%;min-height:330px;display:grid;place-content:center;padding:24px;text-align:center;color:#586a75;font-size:13px;line-height:1.6;background:linear-gradient(135deg,#f5f7f6,#edf2f1)}
+
+/* Shipment result page */
+.shipment-track-page{width:100%;max-width:1600px;min-height:100vh;margin:0 auto;padding:0 max(20px,calc((100% - 1160px)/2));background:radial-gradient(ellipse at 82% 34%,rgba(232,109,47,.055),transparent 31%),linear-gradient(145deg,#f7f9fb 0%,#f3f6f8 58%,#f7f8f7 100%)}
+.shipment-track-page .rail-nav{background:rgba(255,255,255,.8);backdrop-filter:blur(14px);border-color:#e3e9ed}
+.shipment-head{padding:34px 0 24px}
+.shipment-head .back-link{margin-bottom:24px;color:#526675}
+.shipment-head h1{font:700 clamp(28px,3vw,36px)/1.2 Manrope,sans-serif;letter-spacing:-.04em;color:#17384f;margin:12px 0 8px}
+.shipment-head p{font-size:14px;line-height:1.6;color:#617481;margin:0}
+.shipment-grid{display:grid;grid-template-columns:minmax(0,1.55fr) minmax(290px,.8fr);align-items:start;gap:18px}
+.shipment-card{min-width:0;overflow:hidden;border:1px solid rgba(211,222,229,.9);border-radius:14px;background:rgba(255,255,255,.88);box-shadow:0 10px 30px rgba(24,51,75,.055);backdrop-filter:blur(12px)}
+.shipment-card-head{min-height:66px;padding:16px 20px;border-bottom:1px solid #e8edf0;gap:14px}
+.shipment-card-head h2{font:700 16px/1.3 Manrope,sans-serif;color:#17384f}
+.shipment-code{max-width:65%;overflow-wrap:anywhere;border:1px solid #f4dfd2;background:#fff6f0;color:#9c4b24;font:600 12px/1.4 'DM Sans',sans-serif;padding:7px 10px}
+.shipment-route{display:grid;padding:26px 22px;grid-template-columns:minmax(0,1fr) 42px minmax(0,1fr);gap:14px}
+.shipment-stop{min-width:0}
+.shipment-stop small,.shipment-fact small{color:#6b7d88;font-size:10px;font-weight:700;letter-spacing:.08em}
+.shipment-stop small,.shipment-stop strong,.shipment-fact small,.shipment-fact b{display:block}
+.shipment-stop strong{font:650 18px/1.35 Manrope,sans-serif;color:#17384f;overflow-wrap:anywhere}
+.shipment-arrow{width:38px;height:38px;display:grid;place-items:center;border:1px solid #f3d8c8;border-radius:50%;background:#fff7f2;color:#c75c28;font-size:20px}
+.shipment-status{display:flex;margin:0 20px 18px;padding:16px;border:1px solid #f0e2d8;background:linear-gradient(110deg,#fff8f3,#f7f9fa);border-radius:10px;align-items:flex-start}
+.shipment-status-icon{flex:0 0 34px;width:34px;height:34px;border-radius:9px;font-size:15px}
+.shipment-status strong,.shipment-status small{display:block}
+.shipment-status strong{font:700 14px/1.45 Manrope,sans-serif;color:#243f50}
+.shipment-status small{font-size:12px;line-height:1.55;color:#586e7b}
+.shipment-facts{display:grid;grid-template-columns:1fr 1fr;margin:0 20px;padding:16px 0 20px;border-top:1px solid #e8edf0;gap:18px}
+.shipment-fact small{font-size:10px}
+.shipment-fact b{margin-top:6px;font:600 13px/1.45 'DM Sans',sans-serif;color:#29485b;overflow-wrap:anywhere}
+.shipment-disclaimer{padding:18px 20px;color:#566c79;font-size:13px;line-height:1.7;background:transparent}
+.shipment-card .shipment-card-head:not(:first-child){border-top:1px solid #e8edf0;background:rgba(248,250,251,.72)}
+.shipment-admin-link{display:inline-flex;align-items:center;gap:5px;padding:8px 10px;border:1px solid #efd6c7;border-radius:7px;background:#fff9f5;color:#a94f23;font-size:12px}
+.shipment-admin-link:hover{background:#fff0e7}
+.shipment-track-page .rail-footer{border-top:1px solid #dfe7eb;margin-top:28px;padding:18px 0 24px;font-size:11px}
+.shipment-track-page a:focus-visible{outline:3px solid #17384f;outline-offset:3px;border-radius:4px}
+@media(max-width:800px){.shipment-grid{grid-template-columns:minmax(0,1fr)}.shipment-head{padding-top:28px}.shipment-card+.shipment-card{display:grid;grid-template-columns:1fr}.shipment-card+.shipment-card .shipment-card-head:not(:first-child){border-top:1px solid #e8edf0}}
+@media(max-width:520px){.shipment-track-page{padding:0 18px}.shipment-track-page .rail-nav{height:auto;min-height:70px;flex-wrap:wrap;gap:6px;padding:10px 0}.shipment-head{padding:23px 0 19px}.shipment-head .back-link{margin-bottom:20px}.shipment-head h1{font-size:28px}.shipment-head p{font-size:13px}.shipment-card{border-radius:12px}.shipment-card-head{min-height:60px;padding:14px}.shipment-card-head h2{font-size:15px}.shipment-code{max-width:62%;font-size:11px}.shipment-route{padding:21px 14px;grid-template-columns:minmax(0,1fr) 32px minmax(0,1fr);gap:7px}.shipment-stop strong{font-size:15px}.shipment-stop small{font-size:9px}.shipment-arrow{width:30px;height:30px;font-size:17px}.shipment-status{margin:0 12px 14px;padding:13px;gap:9px}.shipment-status strong{font-size:13px}.shipment-status small{font-size:11px}.shipment-facts{margin:0 14px;padding:14px 0 17px;gap:12px}.shipment-fact small{font-size:9px}.shipment-fact b{font-size:12px}.shipment-disclaimer{padding:15px;font-size:12px}.shipment-track-page .rail-footer{margin-top:22px;gap:10px}}
+/* A short first-visit welcome animation, limited to the public landing page. */
+.rail-splash{position:fixed;inset:0;z-index:9999;display:grid;place-items:center;background:radial-gradient(ellipse at 50% 42%,rgba(255,255,255,.98),rgba(243,247,249,.98) 72%);opacity:1;transition:opacity .32s ease,visibility .32s ease}
+.rail-splash.is-closing{opacity:0;visibility:hidden;pointer-events:none}
+.splash-content{display:flex;align-items:center;flex-direction:column;text-align:center}
+.splash-logo{width:142px;height:auto;max-height:64px;object-fit:contain;margin-bottom:24px}
+.splash-rail{width:min(280px,72vw);height:58px;position:relative;margin:0 0 13px;overflow:hidden}
+.splash-track{position:absolute;left:4px;right:4px;top:39px;height:2px;border-radius:2px;background:#dce4e9}
+.splash-train{position:absolute;width:72px;height:42px;top:0;left:calc(50% - 42px);filter:drop-shadow(0 5px 7px rgba(24,51,75,.13));animation:splash-train-pass 1.15s cubic-bezier(.55,.05,.32,1) both}
+.splash-station{position:absolute;top:34px;width:10px;height:10px;border:2px solid #e86d2f;border-radius:50%;background:#fff;z-index:1}
+.splash-station-start{left:0}.splash-station-end{right:0}
+.splash-content>strong{font:800 13px Manrope,sans-serif;letter-spacing:.19em;color:#18334b}
+.splash-caption{margin-top:6px;color:#74838d;font:400 12px 'DM Sans',sans-serif}
+.splash-skip{margin-top:24px;padding:7px 13px;border:1px solid #dce4e9;border-radius:20px;background:rgba(255,255,255,.62);color:#536775;font:500 11px 'DM Sans',sans-serif;cursor:pointer;transition:background .2s,border-color .2s}
+.splash-skip:hover{background:#fff;border-color:#bdcbd4}
+.splash-skip:focus-visible{outline:3px solid #18334b;outline-offset:3px}
+@keyframes splash-train-pass{0%{transform:translateX(-112px);opacity:.45}18%{opacity:1}75%{transform:translateX(40px);opacity:1}100%{transform:translateX(54px);opacity:.95}}
+@media(prefers-reduced-motion:reduce){.splash-train{animation:none;left:calc(50% - 15px)}.rail-splash{transition:none}}

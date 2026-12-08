@@ -1,0 +1,22 @@
+<?php 
+
+// app/Http/Controllers/StationController.php
+namespace App\Http\Controllers;
+
+use App\Models\Station;
+use Illuminate\Http\Request;
+
+class StationController extends Controller
+{
+    public function index()
+    {
+        $stations = Station::query()->orderBy('StationName')->get();
+        return view('stations', compact('stations'));
+    }
+
+    public function data()
+    {
+        $stations = Station::query()->orderBy('StationName')->get();
+        return response()->json($stations);
+    }
+}

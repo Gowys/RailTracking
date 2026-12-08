@@ -1,0 +1,19 @@
+# Local secrets and machine-specific Laravel settings
+/frontend/rail-tracking-frontend/.env
+/frontend/rail-tracking-frontend/.env.testing
+/frontend/rail-tracking-frontend/.env.backup
+/frontend/rail-tracking-frontend/.env.production
+
+# Legacy SQL dump includes a user record and password hash
+/frontend/rail-tracking-frontend/database/laravel.sql
+
+# Build output and local dependencies
+/backend/**/bin/
+/backend/**/obj/
+/frontend/rail-tracking-frontend/vendor/
+/frontend/rail-tracking-frontend/node_modules/
+/frontend/rail-tracking-frontend/public/build/
+/frontend/rail-tracking-frontend/public/hot
+/frontend/rail-tracking-frontend/database/*.sqlite
+/frontend/rail-tracking-frontend/storage/*.key
+/frontend/rail-tracking-frontend/.phpunit.result.cache
